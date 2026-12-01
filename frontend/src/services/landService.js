@@ -108,6 +108,7 @@ const landService = {
   rejectOrder: async (id, reason) => {
     const response = await api.post(`/land/admin/orders/${id}/reject`, { reason });
     return response.data;
+<<<<<<< HEAD
   },
 
   // ==========================================
@@ -143,6 +144,8 @@ const landService = {
   completeExitRequest: async (id) => {
     const response = await api.post(`/land/admin/exits/${id}/complete`);
     return response.data;
+=======
+>>>>>>> 01b86091be64a78bb97fca7d10bf9f7b909e5dc5
   }
 };
 

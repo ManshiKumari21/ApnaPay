@@ -21,12 +21,15 @@ const upiService = {
   deleteUpiHandle: async (id) => {
     const res = await api.delete(`/upi/handles/${id}`);
     return res.data;
+<<<<<<< HEAD
   },
 
   // 4. PATCH /upi/handles/:id/primary - Set default UPI handle
   setPrimaryUpiHandle: async (id) => {
     const res = await api.patch(`/upi/handles/${id}/primary`);
     return res.data;
+=======
+>>>>>>> 01b86091be64a78bb97fca7d10bf9f7b909e5dc5
   }
 };
 

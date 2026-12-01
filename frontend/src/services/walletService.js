@@ -39,6 +39,7 @@ const walletService = {
   getLimits: async () => {
     const response = await api.get('/wallet/limits');
     return response.data;
+<<<<<<< HEAD
   },
 
   // 6. POST /api/wallet/add-money - Add funds to wallet (Instant top-up)
@@ -127,6 +128,8 @@ const walletService = {
   getRazorpayPaymentStatus: async (paymentIdOrOrderId) => {
     const response = await api.get(`/payment/razorpay/payments/${encodeURIComponent(paymentIdOrOrderId)}/status`);
     return response.data;
+=======
+>>>>>>> 01b86091be64a78bb97fca7d10bf9f7b909e5dc5
   }
 };
 

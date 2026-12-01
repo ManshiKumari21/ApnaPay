@@ -1,0 +1,12 @@
+node_modules/
+**/node_modules/
+
+.env
+.env.*
+!.env.example
+
+dist/
+frontend/dist/
+build/
+*.log
+npm-debug.log*
